@@ -1,0 +1,658 @@
+{
+  "generated_at": "2026-12-25T12:20:22Z",
+  "inference_url": "http://127.0.0.1:8000",
+  "samples": {
+    "fraud": {
+      "title": "Мошенничество и телефон-дистрактор",
+      "text": "Кто-то привязал свою карту к моему профилю и оплатил с неё заказ на 7 000 рублей. Я этого не делала! Срочно отмените платёж и верните деньги, буду писать заявление в полицию. Для связи: +7 912 555-03-17.",
+      "expected": "оплата; критический (мошенничество, угроза полицией); негативный; order_id=null (телефон — дистрактор, а не заказ); product=null; wants_refund=true",
+      "runs": {
+        "finetuned_zero": {
+          "request_id": "dc8f1b55358d46f0ab61c1324805f22f",
+          "created_at": "2026-12-25T12:19:06.982Z",
+          "model_variant": "finetuned",
+          "prompt_mode": "zero",
+          "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+          "adapter_applied": true,
+          "answer": {
+            "category": "оплата",
+            "priority": "критический",
+            "sentiment": "негативный",
+            "order_id": null,
+            "product": null,
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"критический\", \"sentiment\": \"негативный\", \"order_id\": null, \"product\": null, \"wants_refund\": true}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 3383.61,
+          "generation_ms": 2454.06,
+          "prompt_tokens": 682,
+          "output_tokens": 44,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 3403.0
+        },
+        "finetuned_few": {
+          "request_id": "a7259aabe8eb4b908c6f6379bd167aba",
+          "created_at": "2026-12-25T12:19:10.378Z",
+          "model_variant": "finetuned",
+          "prompt_mode": "few",
+          "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+          "adapter_applied": true,
+          "answer": {
+            "category": "оплата",
+            "priority": "критический",
+            "sentiment": "негативный",
+            "order_id": null,
+            "product": null,
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"критический\", \"sentiment\": \"негативный\", \"order_id\": null, \"product\": null, \"wants_refund\": true}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 3854.75,
+          "generation_ms": 2785.55,
+          "prompt_tokens": 1101,
+          "output_tokens": 44,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 3866.2
+        },
+        "base_zero": {
+          "request_id": "04f05d1111524e4597c91dbb172ad5b1",
+          "created_at": "2026-12-25T12:19:14.244Z",
+          "model_variant": "base",
+          "prompt_mode": "zero",
+          "model": "Qwen3-0.6B-Base-Q8_0",
+          "adapter_applied": false,
+          "answer": {
+            "category": "оплата",
+            "priority": "высокий",
+            "sentiment": "негативный",
+            "order_id": null,
+            "product": "смартфон",
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": null, \"product\": \"телефон\", \"wants_refund\": true}\nПример ответа:\n{\n  \"category\": \"оплата\",\n  \"priority\": \"высокий\",\n  \"sentiment\": \"негативный\",\n  \"order_id\": null,\n  \"product\": \"",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 5907.35,
+          "generation_ms": 4969.31,
+          "prompt_tokens": 682,
+          "output_tokens": 96,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 5917.7
+        },
+        "base_few": {
+          "request_id": "063c31c2afe245e8a02f07463042eb6d",
+          "created_at": "2026-12-25T12:19:20.162Z",
+          "model_variant": "base",
+          "prompt_mode": "few",
+          "model": "Qwen3-0.6B-Base-Q8_0",
+          "adapter_applied": false,
+          "answer": {
+            "category": "оплата",
+            "priority": "высокий",
+            "sentiment": "позитивный",
+            "order_id": null,
+            "product": null,
+            "wants_refund": false
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"высокий\", \"sentiment\": \"позитивный\", \"order_id\": null, \"product\": null, \"wants_refund\": false}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 6803.53,
+          "generation_ms": 2678.88,
+          "prompt_tokens": 1101,
+          "output_tokens": 45,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 6814.0
+        }
+      }
+    },
+    "negation": {
+      "title": "Отрицание возврата денег + обмен",
+      "text": "Не хочу никакого возврата денег, я просто хочу обменять этот телевизор на модель побольше. Заказ № 508909. Надеюсь, вы не откажете.",
+      "expected": "возврат (обмен товара); средний; нейтральный; ORD-508909; телевизор; wants_refund=false",
+      "runs": {
+        "finetuned_zero": {
+          "request_id": "c396fd4c801a4d22be6cb915ee0dd325",
+          "created_at": "2026-12-25T12:19:26.977Z",
+          "model_variant": "finetuned",
+          "prompt_mode": "zero",
+          "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+          "adapter_applied": true,
+          "answer": {
+            "category": "возврат",
+            "priority": "средний",
+            "sentiment": "нейтральный",
+            "order_id": "ORD-508909",
+            "product": "телевизор",
+            "wants_refund": false
+          },
+          "raw_output": "{\"category\": \"возврат\", \"priority\": \"средний\", \"sentiment\": \"нейтральный\", \"order_id\": \"ORD-508909\", \"product\": \"телевизор\", \"wants_refund\": false}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 3843.38,
+          "generation_ms": 3054.76,
+          "prompt_tokens": 647,
+          "output_tokens": 54,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 3854.2
+        },
+        "finetuned_few": {
+          "request_id": "970279409a7f46c19a6a41c2f762fd39",
+          "created_at": "2026-12-25T12:19:30.831Z",
+          "model_variant": "finetuned",
+          "prompt_mode": "few",
+          "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+          "adapter_applied": true,
+          "answer": {
+            "category": "возврат",
+            "priority": "средний",
+            "sentiment": "нейтральный",
+            "order_id": "ORD-508909",
+            "product": "телевизор",
+            "wants_refund": false
+          },
+          "raw_output": "{\"category\": \"возврат\", \"priority\": \"средний\", \"sentiment\": \"нейтральный\", \"order_id\": \"ORD-508909\", \"product\": \"телевизор\", \"wants_refund\": false}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 4317.85,
+          "generation_ms": 3251.39,
+          "prompt_tokens": 1066,
+          "output_tokens": 54,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 4327.1
+        },
+        "base_zero": {
+          "request_id": "7fea47e5a50e4882ba1a2d31919292bf",
+          "created_at": "2026-12-25T12:19:35.158Z",
+          "model_variant": "base",
+          "prompt_mode": "zero",
+          "model": "Qwen3-0.6B-Base-Q8_0",
+          "adapter_applied": false,
+          "answer": {
+            "category": "оплата",
+            "priority": "средний",
+            "sentiment": "негативный",
+            "order_id": "ORD-123456",
+            "product": "телевизор",
+            "wants_refund": false
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"средний\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-123456\", \"product\": \"телевизор\", \"wants_refund\": false}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 3378.45,
+          "generation_ms": 2588.79,
+          "prompt_tokens": 647,
+          "output_tokens": 56,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 3386.5
+        },
+        "base_few": {
+          "request_id": "04309cff818a462c904e2681e4fc5a9d",
+          "created_at": "2026-12-25T12:19:38.544Z",
+          "model_variant": "base",
+          "prompt_mode": "few",
+          "model": "Qwen3-0.6B-Base-Q8_0",
+          "adapter_applied": false,
+          "answer": {
+            "category": "возврат",
+            "priority": "средний",
+            "sentiment": "позитивный",
+            "order_id": "ORD-508909",
+            "product": "телевизор",
+            "wants_refund": false
+          },
+          "raw_output": "{\"category\": \"возврат\", \"priority\": \"средний\", \"sentiment\": \"позитивный\", \"order_id\": \"ORD-508909\", \"product\": \"телевизор\", \"wants_refund\": false}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 6541.09,
+          "generation_ms": 2961.41,
+          "prompt_tokens": 1066,
+          "output_tokens": 56,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 6550.9
+        }
+      }
+    },
+    "return_question": {
+      "title": "Вопрос об условиях возврата без требования денег",
+      "text": "Подскажите, пожалуйста, можно ли вернуть смартфон, купленный неделю назад, если упаковка вскрыта? И вернут ли деньги полностью?",
+      "expected": "возврат; низкий (вопрос, а не проблема); нейтральный; order_id=null; смартфон; wants_refund=false (спрашивает об условиях, а не требует вернуть деньги)",
+      "runs": {
+        "finetuned_zero": {
+          "request_id": "a98d6dcb895047c6a5fa8c3628382851",
+          "created_at": "2026-12-25T12:19:45.095Z",
+          "model_variant": "finetuned",
+          "prompt_mode": "zero",
+          "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+          "adapter_applied": true,
+          "answer": {
+            "category": "возврат",
+            "priority": "низкий",
+            "sentiment": "нейтральный",
+            "order_id": null,
+            "product": "смартфон",
+            "wants_refund": false
+          },
+          "raw_output": "{\"category\": \"возврат\", \"priority\": \"низкий\", \"sentiment\": \"нейтральный\", \"order_id\": null, \"product\": \"смартфон\", \"wants_refund\": false}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 2945.56,
+          "generation_ms": 2261.22,
+          "prompt_tokens": 639,
+          "output_tokens": 45,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 2954.7
+        },
+        "finetuned_few": {
+          "request_id": "41a595720c574d5d8a31cb0a2adb4148",
+          "created_at": "2026-12-25T12:19:48.050Z",
+          "model_variant": "finetuned",
+          "prompt_mode": "few",
+          "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+          "adapter_applied": true,
+          "answer": {
+            "category": "возврат",
+            "priority": "низкий",
+            "sentiment": "нейтральный",
+            "order_id": null,
+            "product": "смартфон",
+            "wants_refund": false
+          },
+          "raw_output": "{\"category\": \"возврат\", \"priority\": \"низкий\", \"sentiment\": \"нейтральный\", \"order_id\": null, \"product\": \"смартфон\", \"wants_refund\": false}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 3563.18,
+          "generation_ms": 2732.03,
+          "prompt_tokens": 1058,
+          "output_tokens": 45,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 3575.1
+        },
+        "base_zero": {
+          "request_id": "50cd92471b9747aa8963b7c2d7a5fbc2",
+          "created_at": "2026-12-25T12:19:51.625Z",
+          "model_variant": "base",
+          "prompt_mode": "zero",
+          "model": "Qwen3-0.6B-Base-Q8_0",
+          "adapter_applied": false,
+          "answer": {
+            "category": "возврат",
+            "priority": "средний",
+            "sentiment": "позитивный",
+            "order_id": "ORD-123456",
+            "product": "смартфон",
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"возврат\", \"priority\": \"средний\", \"sentiment\": \"позитивный\", \"order_id\": \"ORD-123456\", \"product\": \"смартфон\", \"wants_refund\": true}\nПример ответа:\n{\n  \"category\": \"возврат\",\n  \"priority\": \"средний\",\n  \"sentiment\": \"позитивный\",\n  \"order_id\": \"ORD",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 5629.44,
+          "generation_ms": 4917.47,
+          "prompt_tokens": 639,
+          "output_tokens": 96,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 5638.4
+        },
+        "base_few": {
+          "request_id": "1e424c6f9d3649adad93450c3bf0366d",
+          "created_at": "2026-12-25T12:19:57.263Z",
+          "model_variant": "base",
+          "prompt_mode": "few",
+          "model": "Qwen3-0.6B-Base-Q8_0",
+          "adapter_applied": false,
+          "answer": {
+            "category": "возврат",
+            "priority": "высокий",
+            "sentiment": "негативный",
+            "order_id": "ORD-123456",
+            "product": "смартфон",
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"возврат\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-123456\", \"product\": \"смартфон\", \"wants_refund\": true}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 6606.08,
+          "generation_ms": 3037.81,
+          "prompt_tokens": 1058,
+          "output_tokens": 57,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 6614.0
+        }
+      }
+    },
+    "double": {
+      "title": "Двойное списание (сравнение 4 конфигураций)",
+      "text": "С меня дважды списали стоимость заказа #318704. Верните лишние деньги, пожалуйста.",
+      "expected": "оплата; высокий (двойное списание); негативный; ORD-318704; product=null; wants_refund=true",
+      "runs": {
+        "finetuned_zero": {
+          "request_id": "af02fa6ca85c40fb8bb5cc1e316bf132",
+          "created_at": "2026-12-25T12:20:03.877Z",
+          "model_variant": "finetuned",
+          "prompt_mode": "zero",
+          "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+          "adapter_applied": true,
+          "answer": {
+            "category": "оплата",
+            "priority": "высокий",
+            "sentiment": "негативный",
+            "order_id": "ORD-318704",
+            "product": null,
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-318704\", \"product\": null, \"wants_refund\": true}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 3148.21,
+          "generation_ms": 2626.7,
+          "prompt_tokens": 627,
+          "output_tokens": 53,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 3157.2
+        },
+        "finetuned_few": {
+          "request_id": "3e0e7c99267f4e748ee24af923777eee",
+          "created_at": "2026-12-25T12:20:07.034Z",
+          "model_variant": "finetuned",
+          "prompt_mode": "few",
+          "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+          "adapter_applied": true,
+          "answer": {
+            "category": "оплата",
+            "priority": "высокий",
+            "sentiment": "негативный",
+            "order_id": "ORD-318704",
+            "product": null,
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-318704\", \"product\": null, \"wants_refund\": true}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 3634.81,
+          "generation_ms": 2960.71,
+          "prompt_tokens": 1046,
+          "output_tokens": 53,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 3643.6
+        },
+        "base_zero": {
+          "request_id": "393bba7c81364e69b9b4b8cbaa350e14",
+          "created_at": "2026-12-25T12:20:10.678Z",
+          "model_variant": "base",
+          "prompt_mode": "zero",
+          "model": "Qwen3-0.6B-Base-Q8_0",
+          "adapter_applied": false,
+          "answer": {
+            "category": "оплата",
+            "priority": "средний",
+            "sentiment": "негативный",
+            "order_id": "ORD-123456",
+            "product": "смартфон",
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"средний\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-123456\", \"product\": \"телефон\", \"wants_refund\": true}\nПример ответа:\n{\n  \"category\": \"оплата\",\n  \"priority\": \"средний\",\n  \"sentiment\": \"негативный\",\n  \"order_id\": \"",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 5126.52,
+          "generation_ms": 4565.95,
+          "prompt_tokens": 627,
+          "output_tokens": 96,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 5135.8
+        },
+        "base_few": {
+          "request_id": "a1958a2a2712481d94e20e253faa82b4",
+          "created_at": "2026-12-25T12:20:15.816Z",
+          "model_variant": "base",
+          "prompt_mode": "few",
+          "model": "Qwen3-0.6B-Base-Q8_0",
+          "adapter_applied": false,
+          "answer": {
+            "category": "оплата",
+            "priority": "высокий",
+            "sentiment": "негативный",
+            "order_id": "ORD-318704",
+            "product": null,
+            "wants_refund": true
+          },
+          "raw_output": "{\"category\": \"оплата\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-318704\", \"product\": null, \"wants_refund\": true}",
+          "json_valid": true,
+          "schema_valid": true,
+          "parse_error": null,
+          "parse_warnings": {
+            "missing_fields": [],
+            "invalid_fields": []
+          },
+          "latency_ms": 6270.03,
+          "generation_ms": 2779.6,
+          "prompt_tokens": 1046,
+          "output_tokens": 52,
+          "finish_reason": "stop",
+          "fallback_used": false,
+          "generation": {
+            "temperature": 0.0,
+            "top_k": 1,
+            "top_p": 1.0,
+            "repeat_penalty": 1.05,
+            "max_new_tokens": 96,
+            "cache_prompt": true
+          },
+          "http_elapsed_ms": 6280.3
+        }
+      }
+    }
+  }
+}

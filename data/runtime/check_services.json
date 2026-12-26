@@ -1,0 +1,458 @@
+{
+  "sarcasm/finetuned/zero": {
+    "request_id": "3b7e9026ab764c6c83cdab43e7e185f1",
+    "created_at": "2026-12-25T11:56:19.459Z",
+    "model_variant": "finetuned",
+    "prompt_mode": "zero",
+    "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+    "adapter_applied": true,
+    "answer": {
+      "category": "доставка",
+      "priority": "низкий",
+      "sentiment": "позитивный",
+      "order_id": "ORD-903417",
+      "product": "планшет",
+      "wants_refund": false
+    },
+    "raw_output": "{\"category\": \"доставка\", \"priority\": \"низкий\", \"sentiment\": \"позитивный\", \"order_id\": \"ORD-903417\", \"product\": \"планшет\", \"wants_refund\": false}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 7515.64,
+    "generation_ms": 2798.03,
+    "prompt_tokens": 655,
+    "output_tokens": 54,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "sarcasm/base/zero": {
+    "request_id": "92f97e9600ae462dbd214a48a3eb82af",
+    "created_at": "2026-12-25T11:56:26.984Z",
+    "model_variant": "base",
+    "prompt_mode": "zero",
+    "model": "Qwen3-0.6B-Base-Q8_0",
+    "adapter_applied": false,
+    "answer": {
+      "category": "возврат",
+      "priority": "средний",
+      "sentiment": "негативный",
+      "order_id": "ORD-123456",
+      "product": "планшет",
+      "wants_refund": true
+    },
+    "raw_output": "{\"category\": \"возврат\", \"priority\": \"средний\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-123456\", \"product\": \"планшет\", \"wants_refund\": true}\nПример ответа:\n{\n  \"category\": \"возврат\",\n  \"priority\": \"средний\",\n  \"sentiment\": \"негативный\",\n  \"order_id\": \"",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 9831.5,
+    "generation_ms": 4433.75,
+    "prompt_tokens": 655,
+    "output_tokens": 96,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "sarcasm/finetuned/few": {
+    "request_id": "20c41994eb434538a2e8139d137d6739",
+    "created_at": "2026-12-25T11:56:36.825Z",
+    "model_variant": "finetuned",
+    "prompt_mode": "few",
+    "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+    "adapter_applied": true,
+    "answer": {
+      "category": "доставка",
+      "priority": "низкий",
+      "sentiment": "позитивный",
+      "order_id": "ORD-903417",
+      "product": "планшет",
+      "wants_refund": false
+    },
+    "raw_output": "{\"category\": \"доставка\", \"priority\": \"низкий\", \"sentiment\": \"позитивный\", \"order_id\": \"ORD-903417\", \"product\": \"планшет\", \"wants_refund\": false}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 7091.57,
+    "generation_ms": 2956.65,
+    "prompt_tokens": 1074,
+    "output_tokens": 54,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "sarcasm/base/few": {
+    "request_id": "79036ef133eb41d9b42f8cf24736e279",
+    "created_at": "2026-12-25T11:56:43.925Z",
+    "model_variant": "base",
+    "prompt_mode": "few",
+    "model": "Qwen3-0.6B-Base-Q8_0",
+    "adapter_applied": false,
+    "answer": {
+      "category": "доставка",
+      "priority": "высокий",
+      "sentiment": "позитивный",
+      "order_id": "ORD-903417",
+      "product": "планшет",
+      "wants_refund": false
+    },
+    "raw_output": "{\"category\": \"доставка\", \"priority\": \"высокий\", \"sentiment\": \"позитивный\", \"order_id\": \"ORD-903417\", \"product\": \"планшет\", \"wants_refund\": false}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 7174.1,
+    "generation_ms": 3046.26,
+    "prompt_tokens": 1074,
+    "output_tokens": 57,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "double/finetuned/zero": {
+    "request_id": "305972e30402497db8cf4c6d6b35f23d",
+    "created_at": "2026-12-25T11:56:51.108Z",
+    "model_variant": "finetuned",
+    "prompt_mode": "zero",
+    "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+    "adapter_applied": true,
+    "answer": {
+      "category": "оплата",
+      "priority": "высокий",
+      "sentiment": "негативный",
+      "order_id": "ORD-318704",
+      "product": null,
+      "wants_refund": true
+    },
+    "raw_output": "{\"category\": \"оплата\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-318704\", \"product\": null, \"wants_refund\": true}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 4484.86,
+    "generation_ms": 3791.07,
+    "prompt_tokens": 627,
+    "output_tokens": 53,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "double/base/zero": {
+    "request_id": "e202a005ebaf41eb94dc2be04bdef41f",
+    "created_at": "2026-12-25T11:56:55.603Z",
+    "model_variant": "base",
+    "prompt_mode": "zero",
+    "model": "Qwen3-0.6B-Base-Q8_0",
+    "adapter_applied": false,
+    "answer": {
+      "category": "оплата",
+      "priority": "средний",
+      "sentiment": "негативный",
+      "order_id": "ORD-123456",
+      "product": "смартфон",
+      "wants_refund": true
+    },
+    "raw_output": "{\"category\": \"оплата\", \"priority\": \"средний\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-123456\", \"product\": \"телефон\", \"wants_refund\": true}\nПример ответа:\n{\n  \"category\": \"оплата\",\n  \"priority\": \"средний\",\n  \"sentiment\": \"негативный\",\n  \"order_id\": \"",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 10483.01,
+    "generation_ms": 9954.39,
+    "prompt_tokens": 627,
+    "output_tokens": 96,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "double/finetuned/few": {
+    "request_id": "fa9ee6f93b164d7d9cb45a0087785e30",
+    "created_at": "2026-12-25T11:57:06.099Z",
+    "model_variant": "finetuned",
+    "prompt_mode": "few",
+    "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+    "adapter_applied": true,
+    "answer": {
+      "category": "оплата",
+      "priority": "высокий",
+      "sentiment": "негативный",
+      "order_id": "ORD-318704",
+      "product": null,
+      "wants_refund": true
+    },
+    "raw_output": "{\"category\": \"оплата\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-318704\", \"product\": null, \"wants_refund\": true}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 9726.45,
+    "generation_ms": 5329.46,
+    "prompt_tokens": 1046,
+    "output_tokens": 53,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "double/base/few": {
+    "request_id": "dce858601e144aabacf16856cfd92b99",
+    "created_at": "2026-12-25T11:57:15.833Z",
+    "model_variant": "base",
+    "prompt_mode": "few",
+    "model": "Qwen3-0.6B-Base-Q8_0",
+    "adapter_applied": false,
+    "answer": {
+      "category": "оплата",
+      "priority": "высокий",
+      "sentiment": "негативный",
+      "order_id": "ORD-318704",
+      "product": null,
+      "wants_refund": true
+    },
+    "raw_output": "{\"category\": \"оплата\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-318704\", \"product\": null, \"wants_refund\": true}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 5876.28,
+    "generation_ms": 2264.34,
+    "prompt_tokens": 1046,
+    "output_tokens": 52,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "long/finetuned/zero": {
+    "request_id": "14f7905692354ed1accbff59968e3168",
+    "created_at": "2026-12-25T11:57:21.720Z",
+    "model_variant": "finetuned",
+    "prompt_mode": "zero",
+    "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+    "adapter_applied": true,
+    "answer": {
+      "category": "доставка",
+      "priority": "средний",
+      "sentiment": "негативный",
+      "order_id": "ORD-840127",
+      "product": "умные_часы",
+      "wants_refund": true
+    },
+    "raw_output": "{\"category\": \"доставка\", \"priority\": \"средний\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-840127\", \"product\": \"умные_часы\", \"wants_refund\": true}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 3672.05,
+    "generation_ms": 2420.54,
+    "prompt_tokens": 725,
+    "output_tokens": 58,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "long/finetuned/few": {
+    "request_id": "fe599b4458d8460cb121b0c959f2b519",
+    "created_at": "2026-12-25T11:57:25.400Z",
+    "model_variant": "finetuned",
+    "prompt_mode": "few",
+    "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+    "adapter_applied": true,
+    "answer": {
+      "category": "доставка",
+      "priority": "высокий",
+      "sentiment": "негативный",
+      "order_id": "ORD-840127",
+      "product": "умные_часы",
+      "wants_refund": true
+    },
+    "raw_output": "{\"category\": \"доставка\", \"priority\": \"высокий\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-840127\", \"product\": \"умные_часы\", \"wants_refund\": true}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 7350.2,
+    "generation_ms": 2716.66,
+    "prompt_tokens": 1144,
+    "output_tokens": 59,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "negation/finetuned/zero": {
+    "request_id": "00d123935e6c4b95b1bfdb8bf176b77d",
+    "created_at": "2026-12-25T11:57:32.758Z",
+    "model_variant": "finetuned",
+    "prompt_mode": "zero",
+    "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+    "adapter_applied": true,
+    "answer": {
+      "category": "возврат",
+      "priority": "средний",
+      "sentiment": "нейтральный",
+      "order_id": "ORD-508909",
+      "product": "телевизор",
+      "wants_refund": false
+    },
+    "raw_output": "{\"category\": \"возврат\", \"priority\": \"средний\", \"sentiment\": \"нейтральный\", \"order_id\": \"ORD-508909\", \"product\": \"телевизор\", \"wants_refund\": false}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 2950.44,
+    "generation_ms": 2249.36,
+    "prompt_tokens": 647,
+    "output_tokens": 54,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  },
+  "negation/base/zero": {
+    "request_id": "e42c206d9e6f49bfb4cb4287c6cde63a",
+    "created_at": "2026-12-25T11:57:35.716Z",
+    "model_variant": "base",
+    "prompt_mode": "zero",
+    "model": "Qwen3-0.6B-Base-Q8_0",
+    "adapter_applied": false,
+    "answer": {
+      "category": "оплата",
+      "priority": "средний",
+      "sentiment": "негативный",
+      "order_id": "ORD-123456",
+      "product": "телевизор",
+      "wants_refund": false
+    },
+    "raw_output": "{\"category\": \"оплата\", \"priority\": \"средний\", \"sentiment\": \"негативный\", \"order_id\": \"ORD-123456\", \"product\": \"телевизор\", \"wants_refund\": false}",
+    "json_valid": true,
+    "schema_valid": true,
+    "parse_error": null,
+    "parse_warnings": {
+      "missing_fields": [],
+      "invalid_fields": []
+    },
+    "latency_ms": 2964.98,
+    "generation_ms": 2246.99,
+    "prompt_tokens": 647,
+    "output_tokens": 56,
+    "finish_reason": "stop",
+    "fallback_used": false,
+    "generation": {
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "repeat_penalty": 1.05,
+      "max_new_tokens": 96,
+      "cache_prompt": true
+    }
+  }
+}

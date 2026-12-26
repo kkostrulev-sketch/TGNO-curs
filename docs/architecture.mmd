@@ -1,0 +1,39 @@
+flowchart LR
+    User([Пользователь]) -->|HTTP :8080| UI
+
+    subgraph UI_C["Компонент «Интерфейс» — ui/ :8080"]
+        UI["FastAPI + HTML/CSS/JS<br/>прокси /api/*"]
+    end
+
+    subgraph INF_C["Компонент «Инференс» — inference/ :8000"]
+        INF["FastAPI<br/>промпт → llama.cpp → парсер/валидатор<br/>журнал запросов"]
+    end
+
+    subgraph MON_C["Компонент «Мониторинг» — monitor/ :8001"]
+        MON["FastAPI<br/>/metrics/summary<br/>/metrics (Prometheus)"]
+    end
+
+    subgraph STORE_C["Компонент «Хранение» — storage/"]
+        DB[("SQLite WAL<br/>service.db — журнал запросов")]
+    end
+
+    LLM["llama.cpp server :8081<br/>Qwen3-0.6B-Base Q8_0 (CPU)"]
+    MODEL[("GGUF базовой модели<br/>скачивается при первом запуске")]
+    ADAPTER[("LoRA-адаптер GGUF<br/>artifacts/lora_adapter.gguf")]
+
+    UI -->|"HTTP POST /extract<br/>HTTP GET /requests"| INF
+    UI -->|"HTTP GET /metrics/summary"| MON
+    INF -->|"HTTP POST /completion<br/>lora: [{id, scale}] per-request"| LLM
+    MODEL --> LLM
+    ADAPTER --> LLM
+    INF -->|"INSERT (write)"| DB
+    MON -->|"SELECT (read)"| DB
+
+    DATA[("data/train.jsonl — 1600<br/>data/val.jsonl — 200")] --> TRAIN
+    TRAIN["training/train_lora.py<br/>PEFT LoRA r=16 + TRL SFTTrainer<br/>FP32, CPU/GPU"] -->|"адаптер + convert_lora_to_gguf.py"| ADAPTER
+    TRAIN -->|"params / metrics / artifacts"| MLF[("MLflow<br/>эксперимент support-extraction")]
+    TEST[("eval/test.jsonl — 50 примеров")] --> EVAL
+    EVAL["eval/run_eval.py<br/>4 конфигурации: base/lora × zero/few"] -->|"HTTP POST /extract"| INF
+    EVAL -->|"runs / metrics / артефакты"| MLF
+    MLF --> MLFUI["MLflow UI :5000"]
+    PROM["Prometheus / Grafana"] -.->|"scrape GET /metrics"| MON

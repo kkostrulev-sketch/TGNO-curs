@@ -1,0 +1,14 @@
+Registry store URI not provided. Using backend store URI.
+2026/12/24 14:57:11 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/24 14:57:11 INFO mlflow.store.db.utils: Updating database tables
+[MLflow] Security middleware enabled with default settings (localhost-only). To allow connections from other hosts, use --host 0.0.0.0 and configure --allowed-hosts and --cors-allowed-origins.
+2026/12/24 14:57:13 WARNING mlflow.server: MLflow job execution requirements not met (MLflow job backend does not support Windows system.). Server will start without job execution support. Errors will be surfaced at job invocation time.
+C:\Users\kkost\tgo-course\.venv\Lib\site-packages\mlflow\server\fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+2026/12/24 14:57:20 INFO:     Started server process [11048]
+2026/12/24 14:57:20 INFO:     Waiting for application startup.
+2026/12/24 14:57:20 INFO:     Application startup complete.
+2026/12/24 14:57:20 INFO:     Uvicorn running on http://127.0.0.1:5055 (Press CTRL+C to quit)
+2026/12/24 14:57:21 INFO:     127.0.0.1:55092 - "GET /health HTTP/1.1" 200 OK
+2026/12/24 14:57:21 INFO:     127.0.0.1:55092 - "GET / HTTP/1.1" 200 OK
+2026/12/24 14:57:21 INFO:     127.0.0.1:55092 - "GET /api/2.0/mlflow/experiments/search?max_results=10 HTTP/1.1" 200 OK

@@ -1,0 +1,16 @@
+[project]
+name = "tgo-support-extractor"
+version = "1.0.0"
+description = "Тикет-Разбор: структурированное извлечение полей из обращений в поддержку на дообученной Qwen3-0.6B-Base (LoRA/PEFT)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

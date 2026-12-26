@@ -155,7 +155,6 @@ tgo-support-extractor/
 │   └── architecture.png
 ├── mlflow/                   # mlflow.db + experiments.csv/json (экспорт запусков)
 ├── screenshots/              # скриншоты UI, MLflow, мониторинга, тестов
-├── НЕ СКИДЫВАТЬ.docx         # итоговый Word-отчёт (генерируется scripts/build_report.py)
 └── README.md
 ```
 

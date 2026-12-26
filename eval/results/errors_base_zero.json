@@ -1,0 +1,977 @@
+[
+  {
+    "id": "test-001",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "высокий"
+      },
+      "order_id": {
+        "gold": "ORD-640218",
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      }
+    }
+  },
+  {
+    "id": "test-002",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "высокий",
+        "pred": "средний"
+      },
+      "order_id": {
+        "gold": "ORD-318704",
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      }
+    }
+  },
+  {
+    "id": "test-003",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-004",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      }
+    }
+  },
+  {
+    "id": "test-005",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-006",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      }
+    }
+  },
+  {
+    "id": "test-007",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "высокий",
+        "pred": "низкий"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      }
+    }
+  },
+  {
+    "id": "test-008",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "order_id": {
+        "gold": "ORD-905612",
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-009",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "позитивный"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      }
+    }
+  },
+  {
+    "id": "test-010",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "высокий"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      }
+    }
+  },
+  {
+    "id": "test-011",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-012",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "возврат"
+      },
+      "priority": {
+        "gold": "высокий",
+        "pred": "средний"
+      },
+      "product": {
+        "gold": "телевизор",
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-013",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "высокий",
+        "pred": "средний"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-014",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "возврат"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "order_id": {
+        "gold": "ORD-223344",
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-015",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "возврат"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-016",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "возврат"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "order_id": {
+        "gold": "ORD-778899",
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-017",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-018",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "возврат"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-019",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "возврат"
+      },
+      "priority": {
+        "gold": "высокий",
+        "pred": "средний"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-020",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "возврат"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-021",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      }
+    }
+  },
+  {
+    "id": "test-022",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-024",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "высокий",
+        "pred": "средний"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      }
+    }
+  },
+  {
+    "id": "test-025",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "высокий",
+        "pred": "средний"
+      }
+    }
+  },
+  {
+    "id": "test-026",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "order_id": {
+        "gold": "ORD-505906",
+        "pred": "ORD-123456"
+      }
+    }
+  },
+  {
+    "id": "test-027",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-028",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "позитивный"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-029",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-030",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "возврат",
+        "pred": "оплата"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "order_id": {
+        "gold": "ORD-508909",
+        "pred": "ORD-123456"
+      }
+    }
+  },
+  {
+    "id": "test-031",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-032",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "оплата"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-033",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "возврат"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-034",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-035",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "возврат"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-036",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "возврат"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "order_id": {
+        "gold": "ORD-614325",
+        "pred": null
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-037",
+    "error": null,
+    "json_valid": false,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "<missing>"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "<missing>"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "<missing>"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "<missing>"
+      },
+      "product": {
+        "gold": "телевизор",
+        "pred": "<missing>"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": "<missing>"
+      }
+    }
+  },
+  {
+    "id": "test-038",
+    "error": null,
+    "json_valid": false,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "<missing>"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "<missing>"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "<missing>"
+      },
+      "order_id": {
+        "gold": "ORD-616327",
+        "pred": "<missing>"
+      },
+      "product": {
+        "gold": "наушники",
+        "pred": "<missing>"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": "<missing>"
+      }
+    }
+  },
+  {
+    "id": "test-039",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "возврат"
+      },
+      "priority": {
+        "gold": "критический",
+        "pred": "средний"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-040",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-041",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "возврат"
+      },
+      "priority": {
+        "gold": "средний",
+        "pred": "низкий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-042",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "возврат"
+      },
+      "priority": {
+        "gold": "высокий",
+        "pred": "критический"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-043",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "возврат"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-044",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "возврат"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-045",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "оплата"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-046",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "позитивный"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-047",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-048",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "возврат"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-049",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "средний"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      }
+    }
+  },
+  {
+    "id": "test-050",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "order_id": {
+        "gold": "ORD-840127",
+        "pred": "ORD-123456"
+      }
+    }
+  }
+]

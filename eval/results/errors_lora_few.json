@@ -1,0 +1,131 @@
+[
+  {
+    "id": "test-006",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-011",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-013",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "высокий",
+        "pred": "средний"
+      },
+      "sentiment": {
+        "gold": "негативный",
+        "pred": "нейтральный"
+      }
+    }
+  },
+  {
+    "id": "test-017",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "позитивный"
+      }
+    }
+  },
+  {
+    "id": "test-023",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-026",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-031",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "sentiment": {
+        "gold": "негативный",
+        "pred": "нейтральный"
+      }
+    }
+  },
+  {
+    "id": "test-032",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-034",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-049",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-050",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "возврат",
+        "pred": "доставка"
+      },
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  }
+]

@@ -1,0 +1,574 @@
+[
+  {
+    "id": "test-001",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "негативный",
+        "pred": "позитивный"
+      }
+    }
+  },
+  {
+    "id": "test-003",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      }
+    }
+  },
+  {
+    "id": "test-004",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      }
+    }
+  },
+  {
+    "id": "test-005",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      }
+    }
+  },
+  {
+    "id": "test-006",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "негативный",
+        "pred": "позитивный"
+      }
+    }
+  },
+  {
+    "id": "test-008",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-009",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      }
+    }
+  },
+  {
+    "id": "test-010",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "негативный",
+        "pred": "позитивный"
+      },
+      "wants_refund": {
+        "gold": true,
+        "pred": false
+      }
+    }
+  },
+  {
+    "id": "test-011",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-015",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-016",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      }
+    }
+  },
+  {
+    "id": "test-017",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-018",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "доставка",
+        "pred": "возврат"
+      },
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-020",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      }
+    }
+  },
+  {
+    "id": "test-021",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "позитивный"
+      }
+    }
+  },
+  {
+    "id": "test-022",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-023",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-024",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "возврат",
+        "pred": "оплата"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-251845"
+      }
+    }
+  },
+  {
+    "id": "test-026",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "возврат",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-027",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "позитивный"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-028",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      },
+      "order_id": {
+        "gold": null,
+        "pred": "ORD-123456"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-029",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "возврат",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-030",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "позитивный"
+      }
+    }
+  },
+  {
+    "id": "test-031",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-032",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-033",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      }
+    }
+  },
+  {
+    "id": "test-034",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "wants_refund": {
+        "gold": false,
+        "pred": true
+      }
+    }
+  },
+  {
+    "id": "test-035",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "техническая_поддержка",
+        "pred": "оплата"
+      },
+      "product": {
+        "gold": null,
+        "pred": "смартфон"
+      }
+    }
+  },
+  {
+    "id": "test-036",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      }
+    }
+  },
+  {
+    "id": "test-037",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      }
+    }
+  },
+  {
+    "id": "test-038",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      }
+    }
+  },
+  {
+    "id": "test-039",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-040",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "высокий"
+      },
+      "product": {
+        "gold": "смартфон",
+        "pred": null
+      }
+    }
+  },
+  {
+    "id": "test-041",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      }
+    }
+  },
+  {
+    "id": "test-044",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "высокий"
+      }
+    }
+  },
+  {
+    "id": "test-045",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "оплата"
+      },
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "нейтральный",
+        "pred": "негативный"
+      }
+    }
+  },
+  {
+    "id": "test-046",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "низкий",
+        "pred": "средний"
+      }
+    }
+  },
+  {
+    "id": "test-047",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "category": {
+        "gold": "аккаунт",
+        "pred": "благодарность"
+      },
+      "priority": {
+        "gold": "низкий",
+        "pred": "нейтральный"
+      }
+    }
+  },
+  {
+    "id": "test-049",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "критический",
+        "pred": "высокий"
+      },
+      "sentiment": {
+        "gold": "негативный",
+        "pred": "позитивный"
+      },
+      "wants_refund": {
+        "gold": true,
+        "pred": false
+      }
+    }
+  },
+  {
+    "id": "test-050",
+    "error": null,
+    "json_valid": true,
+    "diffs": {
+      "priority": {
+        "gold": "средний",
+        "pred": "высокий"
+      }
+    }
+  }
+]

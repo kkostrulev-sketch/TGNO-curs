@@ -1,0 +1,364 @@
+{
+  "test_path": "eval/test.jsonl",
+  "n_examples": 50,
+  "inference_url": "http://127.0.0.1:8000",
+  "generated_at": "2026-12-25T12:15:45Z",
+  "configs": [
+    {
+      "config": "base_zero",
+      "model_variant": "base",
+      "prompt_mode": "zero",
+      "model": "Qwen3-0.6B-Base-Q8_0",
+      "duration_sec": 224.6,
+      "prompt_tokens_mean": 647.58,
+      "metrics": {
+        "n": 50,
+        "micro_precision": 0.4931,
+        "micro_recall": 0.4733,
+        "micro_f1": 0.483,
+        "macro_f1": 0.483,
+        "exact_match": 0.02,
+        "field_accuracy_mean": 0.4733,
+        "json_valid_rate": 0.96,
+        "schema_valid_rate": 0.96,
+        "error_rate": 0.0,
+        "counts": {
+          "tp": 142,
+          "fp": 146,
+          "fn": 158,
+          "exact_matches": 1
+        },
+        "latency_ms": {
+          "mean": 4374.26,
+          "p50": 4483.74,
+          "p95": 5329.14,
+          "max": 5971.63,
+          "total": 218713.1
+        },
+        "tokens": {
+          "output_mean": 88.16,
+          "output_total": 4408,
+          "prompt_mean": 647.58,
+          "tokens_per_second_mean": 20.2
+        },
+        "memory": {
+          "llama_server_mean_mb": 1073.9,
+          "llama_server_max_mb": 1073.9,
+          "inference_mean_mb": 63.8,
+          "inference_max_mb": 64.3
+        },
+        "fields": {
+          "category": {
+            "precision": 0.5208,
+            "recall": 0.5,
+            "f1": 0.5102,
+            "accuracy": 0.5,
+            "support_non_null": 50
+          },
+          "priority": {
+            "precision": 0.4792,
+            "recall": 0.46,
+            "f1": 0.4694,
+            "accuracy": 0.46,
+            "support_non_null": 50
+          },
+          "sentiment": {
+            "precision": 0.5833,
+            "recall": 0.56,
+            "f1": 0.5714,
+            "accuracy": 0.56,
+            "support_non_null": 50
+          },
+          "order_id": {
+            "precision": 0.5625,
+            "recall": 0.54,
+            "f1": 0.551,
+            "accuracy": 0.54,
+            "support_non_null": 25
+          },
+          "product": {
+            "precision": 0.5,
+            "recall": 0.48,
+            "f1": 0.4898,
+            "accuracy": 0.48,
+            "support_non_null": 27
+          },
+          "wants_refund": {
+            "precision": 0.3125,
+            "recall": 0.3,
+            "f1": 0.3061,
+            "accuracy": 0.3,
+            "support_non_null": 50
+          }
+        }
+      }
+    },
+    {
+      "config": "base_few",
+      "model_variant": "base",
+      "prompt_mode": "few",
+      "model": "Qwen3-0.6B-Base-Q8_0",
+      "duration_sec": 172.01,
+      "prompt_tokens_mean": 1066.58,
+      "metrics": {
+        "n": 50,
+        "micro_precision": 0.7567,
+        "micro_recall": 0.7567,
+        "micro_f1": 0.7567,
+        "macro_f1": 0.7567,
+        "exact_match": 0.2,
+        "field_accuracy_mean": 0.7567,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.98,
+        "error_rate": 0.0,
+        "counts": {
+          "tp": 227,
+          "fp": 73,
+          "fn": 73,
+          "exact_matches": 10
+        },
+        "latency_ms": {
+          "mean": 3299.1,
+          "p50": 3258.62,
+          "p95": 3818.62,
+          "max": 6206.25,
+          "total": 164954.92
+        },
+        "tokens": {
+          "output_mean": 51.0,
+          "output_total": 2550,
+          "prompt_mean": 1066.58,
+          "tokens_per_second_mean": 15.62
+        },
+        "memory": {
+          "llama_server_mean_mb": 1073.9,
+          "llama_server_max_mb": 1074.2,
+          "inference_mean_mb": 63.4,
+          "inference_max_mb": 65.1
+        },
+        "fields": {
+          "category": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "accuracy": 0.8,
+            "support_non_null": 50
+          },
+          "priority": {
+            "precision": 0.3,
+            "recall": 0.3,
+            "f1": 0.3,
+            "accuracy": 0.3,
+            "support_non_null": 50
+          },
+          "sentiment": {
+            "precision": 0.7,
+            "recall": 0.7,
+            "f1": 0.7,
+            "accuracy": 0.7,
+            "support_non_null": 50
+          },
+          "order_id": {
+            "precision": 0.94,
+            "recall": 0.94,
+            "f1": 0.94,
+            "accuracy": 0.94,
+            "support_non_null": 25
+          },
+          "product": {
+            "precision": 0.96,
+            "recall": 0.96,
+            "f1": 0.96,
+            "accuracy": 0.96,
+            "support_non_null": 27
+          },
+          "wants_refund": {
+            "precision": 0.84,
+            "recall": 0.84,
+            "f1": 0.84,
+            "accuracy": 0.84,
+            "support_non_null": 50
+          }
+        }
+      }
+    },
+    {
+      "config": "lora_zero",
+      "model_variant": "finetuned",
+      "prompt_mode": "zero",
+      "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+      "duration_sec": 150.86,
+      "prompt_tokens_mean": 647.58,
+      "metrics": {
+        "n": 50,
+        "micro_precision": 0.9633,
+        "micro_recall": 0.9633,
+        "micro_f1": 0.9633,
+        "macro_f1": 0.9633,
+        "exact_match": 0.82,
+        "field_accuracy_mean": 0.9633,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "error_rate": 0.0,
+        "counts": {
+          "tp": 289,
+          "fp": 11,
+          "fn": 11,
+          "exact_matches": 41
+        },
+        "latency_ms": {
+          "mean": 2889.88,
+          "p50": 2878.59,
+          "p95": 3297.07,
+          "max": 3887.69,
+          "total": 144493.87
+        },
+        "tokens": {
+          "output_mean": 50.54,
+          "output_total": 2527,
+          "prompt_mean": 647.58,
+          "tokens_per_second_mean": 17.51
+        },
+        "memory": {
+          "llama_server_mean_mb": 1122.3,
+          "llama_server_max_mb": 1126.7,
+          "inference_mean_mb": 58.6,
+          "inference_max_mb": 59.1
+        },
+        "fields": {
+          "category": {
+            "precision": 0.94,
+            "recall": 0.94,
+            "f1": 0.94,
+            "accuracy": 0.94,
+            "support_non_null": 50
+          },
+          "priority": {
+            "precision": 0.94,
+            "recall": 0.94,
+            "f1": 0.94,
+            "accuracy": 0.94,
+            "support_non_null": 50
+          },
+          "sentiment": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9,
+            "accuracy": 0.9,
+            "support_non_null": 50
+          },
+          "order_id": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "support_non_null": 25
+          },
+          "product": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "support_non_null": 27
+          },
+          "wants_refund": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "support_non_null": 50
+          }
+        }
+      }
+    },
+    {
+      "config": "lora_few",
+      "model_variant": "finetuned",
+      "prompt_mode": "few",
+      "model": "Qwen3-0.6B-Base-Q8_0+LoRA",
+      "duration_sec": 170.3,
+      "prompt_tokens_mean": 1066.58,
+      "metrics": {
+        "n": 50,
+        "micro_precision": 0.9567,
+        "micro_recall": 0.9567,
+        "micro_f1": 0.9567,
+        "macro_f1": 0.9567,
+        "exact_match": 0.78,
+        "field_accuracy_mean": 0.9567,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.98,
+        "error_rate": 0.0,
+        "counts": {
+          "tp": 287,
+          "fp": 13,
+          "fn": 13,
+          "exact_matches": 39
+        },
+        "latency_ms": {
+          "mean": 3291.81,
+          "p50": 3282.33,
+          "p95": 3727.12,
+          "max": 4204.82,
+          "total": 164590.28
+        },
+        "tokens": {
+          "output_mean": 50.46,
+          "output_total": 2523,
+          "prompt_mean": 1066.58,
+          "tokens_per_second_mean": 15.33
+        },
+        "memory": {
+          "llama_server_mean_mb": 1084.4,
+          "llama_server_max_mb": 1126.7,
+          "inference_mean_mb": 58.5,
+          "inference_max_mb": 59.1
+        },
+        "fields": {
+          "category": {
+            "precision": 0.98,
+            "recall": 0.98,
+            "f1": 0.98,
+            "accuracy": 0.98,
+            "support_non_null": 50
+          },
+          "priority": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "accuracy": 0.8,
+            "support_non_null": 50
+          },
+          "sentiment": {
+            "precision": 0.96,
+            "recall": 0.96,
+            "f1": 0.96,
+            "accuracy": 0.96,
+            "support_non_null": 50
+          },
+          "order_id": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "support_non_null": 25
+          },
+          "product": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "support_non_null": 27
+          },
+          "wants_refund": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0,
+            "support_non_null": 50
+          }
+        }
+      }
+    }
+  ]
+}

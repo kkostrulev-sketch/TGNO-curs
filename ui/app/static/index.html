@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тикет-Разбор — извлечение полей из обращений</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">ТР</div>
+      <div>
+        <h1>Тикет-Разбор</h1>
+        <p class="subtitle">Структурированное извлечение полей из обращений в поддержку · Qwen3-0.6B-Base + LoRA</p>
+      </div>
+    </div>
+    <div class="status-group" aria-label="Состояние сервисов">
+      <span class="badge" id="status-inference"><span class="dot"></span>Инференс</span>
+      <span class="badge" id="status-adapter"><span class="dot"></span>LoRA-адаптер</span>
+      <span class="badge" id="status-monitor"><span class="dot"></span>Мониторинг</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card input-card">
+      <div class="card-head">
+        <div>
+          <h2>Обращение клиента</h2>
+          <p class="muted">Введите текст обращения — сервис вернёт шесть структурированных полей в JSON.</p>
+        </div>
+      </div>
+
+      <div class="samples" aria-label="Примеры обращений">
+        <button type="button" class="chip sample-btn" data-sample="double">Двойное списание</button>
+        <button type="button" class="chip sample-btn" data-sample="fraud">Мошенничество</button>
+        <button type="button" class="chip sample-btn" data-sample="negation">Отрицание возврата</button>
+        <button type="button" class="chip sample-btn" data-sample="return_question">Вопрос о возврате</button>
+      </div>
+
+      <textarea id="text-input" rows="7" maxlength="4000" spellcheck="false"
+        placeholder="Например: С меня дважды списали стоимость заказа 318704. Верните лишние деньги, пожалуйста."></textarea>
+      <div class="textarea-foot">
+        <span class="muted">До 4000 символов</span>
+        <span class="muted"><span id="char-count">0</span> символов</span>
+      </div>
+
+      <div class="options">
+        <fieldset class="option-group">
+          <legend>Модель</legend>
+          <label class="radio-card">
+            <input type="radio" name="model" value="finetuned" checked>
+            <span><strong>Дообученная</strong><small>Qwen3-0.6B-Base + LoRA-адаптер</small></span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="model" value="base">
+            <span><strong>Базовая</strong><small>Qwen3-0.6B-Base без адаптера</small></span>
+          </label>
+        </fieldset>
+
+        <fieldset class="option-group">
+          <legend>Промпт</legend>
+          <label class="radio-card">
+            <input type="radio" name="mode" value="zero" checked>
+            <span><strong>Zero-shot</strong><small>Только инструкция и обращение</small></span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="mode" value="few">
+            <span><strong>Few-shot</strong><small>4 фиксированных примера в промпте</small></span>
+          </label>
+        </fieldset>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn primary" id="extract-btn">Извлечь поля</button>
+        <button type="button" class="btn ghost" id="compare-btn">Сравнить 4 конфигурации</button>
+      </div>
+      <div class="error-box" id="error-box" role="alert" hidden></div>
+    </section>
+
+    <section class="card result-card">
+      <div class="card-head">
+        <div>
+          <h2>Результат</h2>
+          <p class="muted">Разобранные поля, метаданные запроса и сырой ответ модели.</p>
+        </div>
+        <span class="pill neutral" id="result-status">Ожидание</span>
+      </div>
+
+      <div class="empty-state" id="result-empty">
+        <div class="empty-icon" aria-hidden="true">{ }</div>
+        <p><strong>Здесь появится JSON.</strong></p>
+        <p class="muted">Введите обращение и нажмите «Извлечь поля» или выберите один из примеров выше.</p>
+      </div>
+
+      <div id="result-content" hidden>
+        <div class="meta-row">
+          <span class="meta-chip"><span class="meta-label">Модель</span><span id="meta-model">—</span></span>
+          <span class="meta-chip"><span class="meta-label">Режим</span><span id="meta-mode">—</span></span>
+          <span class="meta-chip"><span class="meta-label">request_id</span><code id="meta-request">—</code></span>
+        </div>
+
+        <div class="fields-grid" id="fields-grid"></div>
+
+        <div class="kpi-strip">
+          <div class="kpi"><span class="kpi-label">Время ответа</span><span class="kpi-value" id="meta-latency">—</span></div>
+          <div class="kpi"><span class="kpi-label">Генерация</span><span class="kpi-value" id="meta-generation">—</span></div>
+          <div class="kpi"><span class="kpi-label">Токены (prompt / out)</span><span class="kpi-value" id="meta-tokens">—</span></div>
+          <div class="kpi"><span class="kpi-label">JSON / схема</span><span class="kpi-value" id="meta-valid">—</span></div>
+        </div>
+
+        <div class="raw-block">
+          <div class="raw-head">
+            <span>Сырой ответ модели</span>
+            <span class="muted" id="meta-finish">—</span>
+          </div>
+          <pre id="raw-output"></pre>
+        </div>
+        <div class="error-box" id="parse-error" hidden></div>
+      </div>
+    </section>
+
+    <section class="card compare-card" id="compare-card" hidden>
+      <div class="card-head">
+        <div>
+          <h2>Сравнение конфигураций</h2>
+          <p class="muted">Один и тот же текст через дообученную и базовую модель в режимах zero-shot и few-shot.</p>
+        </div>
+        <span class="pill neutral" id="compare-status">—</span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table" id="compare-table">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card history-card">
+      <div class="card-head">
+        <div>
+          <h2>История запросов</h2>
+          <p class="muted">Последние обращения из журнала (SQLite) через API инференса.</p>
+        </div>
+        <button type="button" class="btn small ghost" id="history-refresh">Обновить</button>
+      </div>
+      <div id="history-list" class="history-list">
+        <p class="muted">Загрузка…</p>
+      </div>
+    </section>
+
+    <section class="card monitor-card">
+      <div class="card-head">
+        <div>
+          <h2>Мониторинг</h2>
+          <p class="muted">Живые метрики сервиса мониторинга (без eval-прогонов).</p>
+        </div>
+        <button type="button" class="btn small ghost" id="monitor-refresh">Обновить</button>
+      </div>
+      <div class="kpi-strip four">
+        <div class="kpi"><span class="kpi-label">Запросов</span><span class="kpi-value" id="mon-total">—</span></div>
+        <div class="kpi"><span class="kpi-label">Среднее время</span><span class="kpi-value" id="mon-avg">—</span></div>
+        <div class="kpi"><span class="kpi-label">p95</span><span class="kpi-value" id="mon-p95">—</span></div>
+        <div class="kpi"><span class="kpi-label">Отказы</span><span class="kpi-value" id="mon-fail">—</span></div>
+        <div class="kpi"><span class="kpi-label">Выходные токены</span><span class="kpi-value" id="mon-tokens">—</span></div>
+        <div class="kpi"><span class="kpi-label">JSON валиден</span><span class="kpi-value" id="mon-json">—</span></div>
+        <div class="kpi"><span class="kpi-label">Схема валидна</span><span class="kpi-value" id="mon-schema">—</span></div>
+        <div class="kpi"><span class="kpi-label">Ток/с (сред.)</span><span class="kpi-value" id="mon-tps">—</span></div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table compact" id="monitor-table">
+          <thead>
+            <tr><th>Конфигурация</th><th>Запросов</th><th>Отказов</th><th>Среднее время</th><th>Токены</th></tr>
+          </thead>
+          <tbody><tr><td colspan="5" class="muted">Нет данных</td></tr></tbody>
+        </table>
+      </div>
+      <p class="muted prom-note">Prometheus-метрики: <a href="/api/monitor/prometheus" target="_blank" rel="noopener">/api/monitor/prometheus</a> (прокси на <code>/metrics</code> сервиса мониторинга)</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Тикет-Разбор · курсовой проект · UI общается с инференсом и мониторингом только по HTTP</span>
+    <span>FastAPI · llama.cpp · PEFT/LoRA · SQLite · MLflow</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
